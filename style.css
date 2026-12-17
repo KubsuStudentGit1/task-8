@@ -95,6 +95,47 @@ body {
     cursor: pointer;
 }
 
+.feedback-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.feedback-modal-backdrop.d-none {
+    display: none;
+}
+
+.feedback-modal-dialog {
+    width: 100%;
+    max-width: 480px;
+    max-height: 100dvh;
+    overflow-y: auto;
+}
+
+@media (max-width: 575.98px) {
+    .feedback-modal-dialog {
+        padding: 10px !important;
+    }
+
+    .feedback-modal-dialog .mb-2 {
+        margin-bottom: 0.35rem !important;
+    }
+
+    .feedback-modal-dialog .form-control-sm {
+        padding: 0.2rem 0.45rem;
+        font-size: 0.85rem;
+    }
+
+    .feedback-modal-dialog textarea.form-control-sm {
+        rows: 1;
+    }
+}
+
 .pager-dot.active {
     background-color: #7092be;
 
