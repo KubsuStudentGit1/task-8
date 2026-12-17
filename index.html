@@ -236,6 +236,61 @@
                 </div>
             </section>
 
+            <section class="content-section col-12 my-4" id="feedback8-section">
+                <div class="p-3 bg-light border rounded">
+                    <h2>Обратная связь</h2>
+                    <p class="mb-3">Нажмите кнопку, чтобы открыть форму обратной связи во всплывающем окне.</p>
+                    <button type="button" class="btn btn-primary" id="open-feedback-btn">Открыть форму</button>
+                </div>
+            </section>
+            
+            <div class="feedback-modal-backdrop d-none" id="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title">
+                <div class="feedback-modal-dialog bg-white border rounded shadow p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h3 class="h5 m-0" id="feedback-modal-title">Форма обратной связи</h3>
+                        <button type="button" class="btn-close" id="close-feedback-btn" aria-label="Закрыть"></button>
+                    </div>
+            
+                    <form id="feedback-form" action="https://formcarry.com/s/YOUR_FORM_ID" method="POST" novalidate>
+                        <div class="mb-2">
+                            <label for="fb-name" class="form-label form-label-sm mb-1">ФИО</label>
+                            <input type="text" class="form-control form-control-sm" id="fb-name" name="name" required>
+                        </div>
+            
+                        <div class="mb-2">
+                            <label for="fb-email" class="form-label form-label-sm mb-1">Email</label>
+                            <input type="email" class="form-control form-control-sm" id="fb-email" name="email" required>
+                        </div>
+            
+                        <div class="mb-2">
+                            <label for="fb-phone" class="form-label form-label-sm mb-1">Телефон</label>
+                            <input type="tel" class="form-control form-control-sm" id="fb-phone" name="phone" required>
+                        </div>
+            
+                        <div class="mb-2">
+                            <label for="fb-org" class="form-label form-label-sm mb-1">Организация</label>
+                            <input type="text" class="form-control form-control-sm" id="fb-org" name="organization">
+                        </div>
+            
+                        <div class="mb-2">
+                            <label for="fb-message" class="form-label form-label-sm mb-1">Сообщение</label>
+                            <textarea class="form-control form-control-sm" id="fb-message" name="message" rows="2" required></textarea>
+                        </div>
+            
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="fb-consent" name="consent" required>
+                            <label class="form-check-label small" for="fb-consent">
+                                Согласен на обработку персональных данных
+                            </label>
+                        </div>
+            
+                        <div id="feedback-status" class="small mb-2" role="status" aria-live="polite"></div>
+            
+                        <button type="submit" class="btn btn-primary btn-sm w-100" id="submit-feedback-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+
         </div>
     </main>
 
